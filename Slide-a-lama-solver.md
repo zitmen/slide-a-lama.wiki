@@ -1,5 +1,7 @@
 _Jedná se o přepis mého blogpostu ze dne 9.9.2011_
 
+![slide-a-lama](https://raw.githubusercontent.com/wiki/zitmen/slide-a-lama/bin/slide-a-lama-poster.jpg)
+
 Zřejmě znáte populární hru, jenž se proslavila prostřednictvím ICQ, zvanou Slide-a-lama. Jde o logickou hru pro dva hráče, kteří sdílí plochu 5x5 kamenů, na kterých jsou různé vzory. Střídavě do ní vsunují další kameny, čímž se snaží vytvořit řádky/sloupce se třemi, čtyřmi nebo pěti po sobě jdoucími kameny stejného vzoru. Existuje ještě pokerový mód, kde se skládají karetní kombinace jako ve hře poker.
 
 Bohužel, i když se mi hra líbí, ji hraju opravdu mizerně a moje přítelkyně mě v ní drtivě poráží, což jako soutěživý člověk těžce nesu. Tomu je ale konec, protože jsem se rozhodl napsat si program, který bude hrát za mě a pěkně mého soupeře podrtí. Tento program jsem již dokončil a nyní Vám ho představím.
@@ -47,5 +49,6 @@ Program splnil účel, konečně vyhrávám. Navíc můžu mít čisté svědom�
 Na místě je taky poděkování mému ACM parťákovi Martinu Hanákovi (hanakus), který mi pomohl s testováním - díky.
 
 
-Odkaz ke stažení: Slide-a-lama_solver.exe
-Zdrojový kód: solver.cpp
+Odkaz ke stažení: [Slide-a-lama_solver.exe](https://raw.githubusercontent.com/wiki/zitmen/slide-a-lama/bin/Slide-a-lama_solver.exe)
+
+Zdrojový kód: [solver.cpp](https://github.com/zitmen/slide-a-lama/blob/master/solver.cpp)

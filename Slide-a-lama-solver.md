@@ -36,6 +36,8 @@ Zajisté si všimnete, že okno se hrou krade při tazích focus. Pokud tedy chc
 
 Jinak je ovládání velice snadné...stačí se držet instrukcí, které program vypisuje, viz [video](https://www.youtube.com/watch?v=nQu6FuhnWAg). Tady se snažíme s hanakusem program potrápit, ale moc se nám to nedaří...
 
+[![Slide-a-lama gameplay video](http://img.youtube.com/vi/nQu6FuhnWAg/0.jpg)](http://www.youtube.com/watch?v=nQu6FuhnWAg)
+
 Nedostatky v ovládání, které jsem neřešil nebo nevyřešil:
 * pokud jste v automatickém režimu a vyskočí vám informační bublina v nástrojové liště nebo vám přijde zpráva na ICQ nebo tak něco, tak se čekání zasekne, protože okno přijde o focus - v tom případě počkejte na svůj tah a podržte CTRL jako v manuálním módu a vše zas začne běžet tak, jak má
 * občas nedojde k automatickému kliknutí, pouze se nastaví pozice pro vložení kostky - v módu hry, kde je každý tah omezen na 10s to vůbec nevadí, protože po vypršení tohoto časového limitu se kostka správně zasune; pokud hrajete mód bez časového intervalu, musíte kliknout ručně
